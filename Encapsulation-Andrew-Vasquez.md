@@ -1,1 +1,0 @@
-Encapsulation is a concept that protects your code or your groups code from being modified.  
