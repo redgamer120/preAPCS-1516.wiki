@@ -1,0 +1,2 @@
+The process of problem solving are 1 define the problem 2 generate solutions 3 decide the course of action 4 implement the solution 5 evaluate the solution.
+The expected are pretty large so you can solve your own problems.
